@@ -4,12 +4,18 @@
 
 Seven real cars, built cube by cube at their real size. Open the garage and swap the engine, bolt on a turbo, drop it on coilovers, paint it any colour. The shop checks every part against the real car before it lets you drive away. Then take it out on the highway and feel what you built.
 
-**▶ [Play in your browser](https://uncannycannibal.github.io/Voxel-garage/)**
+**▶ [Play in your browser](https://badquestions.github.io/Voxel-garage/)**
 - Chrome or Edge on a computer. On a touch screen, on-screen pedals and steering appear, and game controllers work too.
 - Nothing to install.
 - Sound starts off: switch it on in the menu under Drive and view.
 
 ![Tesla Model X Plaid with its falcon-wing doors and front doors open](media/hero_modelx_falcon.png)
+
+## Follow one engineering decision
+
+Fit a part in the shop, then try the car on the highway. The same build has to satisfy three checks. the part fits the car, the moving pieces clear each other, and the car responds when you drive it. You can trace those decisions in the [fitment rules](gar/fit.js), [collision checks](gar/collision_suite.js), and [traffic smoke test](t/traffic_smoke.py).
+
+For another physical simulation, visit [Showbotics](https://github.com/badquestions/showbotics). For an applied AI workflow with a local Ollama demo, see [Missed Call Agent](https://github.com/badquestions/missed-call-agent).
 
 ## Seven cars, built to the millimetre
 
